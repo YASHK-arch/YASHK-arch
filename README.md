@@ -158,7 +158,7 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
     </td>
     <td>
       <details>
-        <summary><b>Contributor @ FOSSASIA</b> &nbsp;·&nbsp; <sub>7 merged PRs ▾</sub><br>
+        <summary><b>Contributor @ FOSSASIA</b> &nbsp;·&nbsp; <sub>8 merged PRs ▾</sub><br>
         <sub>Free and Open Source Software for Asia</sub></summary>
         <br>
         <table>
@@ -166,6 +166,11 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
             <th align="left">Pull Request</th>
             <th align="left">Repository</th>
             <th align="left">Merged</th>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/fossasia/eventyay/pull/8063"><b>#8063</b> — fix(orga): render Rooms, Tracks, and Session Types table headings as plain bold text</a></td>
+            <td><code>fossasia/eventyay</code></td>
+            <td><sub>2026-12-09</sub></td>
           </tr>
           <tr>
             <td><a href="https://github.com/fossasia/voxbento/pull/1281"><b>#1281</b> — test(translation): follow-ups for load harness after #1230 (#1279)</a></td>
