@@ -1,68 +1,28 @@
 <div align="center">
 
-<img src="./assets/ascii.svg" width="460" alt="Yash Kumar"/>
-
-<img src="./assets/stats.svg" width="620" alt="Contributions in the last year"/>
-
-<a href="https://www.youtube.com/@beyondyourthoughts"><img src="https://img.shields.io/badge/YouTube-%231a1a1a.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-<a href="https://x.com/Yash%20Kumar"><img src="https://img.shields.io/badge/X-%231a1a1a.svg?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://linkedin.com/in/yash-kumar-836847279"><img src="https://img.shields.io/badge/LinkedIn-%231a1a1a.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:yashkumar02006@gmail.com"><img src="https://img.shields.io/badge/Email-%231a1a1a.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
-
 <img src="./assets/hd-about.svg" width="620" alt="about"/>
 
-> Full-Stack Developer | AI/ML | Data Science<br>
+> Full-Stack Developer | AI/ML | Data Science
 > cooking up real projects fr 🍳
 
-shipping fast, testing on real users, and ghosting what doesn't work. currently locked in and building cool stuff.<br>
+shipping fast, testing on real users, and ghosting what doesn't work. currently locked in and building cool stuff.
 grinding DSA > doomscrolling TikTok 💀
 
 <br>
-
 
 <img src="./assets/hd-stack.svg" width="620" alt="stack"/>
 
 <div align="center">
 
-<img src="./assets/bento.svg" width="100%" alt="Tech Stack Bento Box" />
-
-</div>
-
 <br>
 
-<sup><sup>Top</sup></sup> <img src="./assets/hd-projects.svg" width="620" alt="projects" style="vertical-align: middle;" align="center"/>
+<sup></sup><sup>Top</sup> 
 
 <table width="100%" style="border: none; border-collapse: collapse;">
   <tr>
     <td width="70%" valign="top">
 
-**[RepoOwl-extension](https://github.com/YASHK-arch/RepoOwl-extension)** &nbsp;Â·&nbsp; <samp>javascript, typescript, plpgsql</samp><br>
-AI-powered GitHub issue triage & duplicate detection. Automate your workflow,<br>
-surface technical insights, and keep your repository organized with LLMs.
-
-
-
-**[OmniReceipt-parser](https://github.com/YASHK-arch/OmniReceipt-parser)** &nbsp;Â·&nbsp; <samp>typescript, next.js</samp><br>
-Turn physical receipts into structured data instantly. Built with Next.js and<br>
-Google Gemini, featuring built-in edge-case handling and analysis logs.
-
-
-
-**[VISION_RUSH-Deepfake-Detection-Engine](https://github.com/YASHK-arch/VISION_RUSH-Deepfake-Detection-Engine)** &nbsp;Â·&nbsp; <samp>python, pytorch</samp><br>
-Self-trained deepfake video detection system built using a Vision Transformer<br>
-(ViT-B/14 with DINOv2 backbone).
-
-</td>
-<td width="25%" align="center" valign="middle">
-<img src="https://media1.tenor.com/m/T3s7GBetU0sAAAAd/pigeon-doctor-pigeon.gif" alt="Doctor Pigeon" width="100%" />
-</td>
-</tr>
-</table>
-
 <br>
-
 
 <img src="./assets/hd-stats.svg" width="620" alt="stats"/>
 
@@ -76,23 +36,6 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
 </td>
 <td align="center">
 
-<img src="./assets/streak.svg" width="620" alt="Current and longest streak"/>
-
-<img src="./assets/langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-
-</td>
-</tr>
-</table>
-<br>
-<img src="./assets/year.svg" width="100%" alt="The last year, one character per day"/>
-
-<br>
-<img src="./assets/activity.svg" width="100%" alt="Commit Activity Graph" />
-
-</div>
-<br>
-<img src="./assets/hd-achievements.svg" width="620" alt="achievements"/>
-
 <br>
 
 ### 🌐 Open Source
@@ -104,7 +47,7 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
     </td>
     <td>
       <details>
-        <summary><b>Contributor @ GSSOC '26</b> &nbsp;·&nbsp; <sub>7 merged PRs ▾</sub><br>
+        <summary><b>Contributor @ GSSOC '26</b>  ·  <sub>7 merged PRs ▾</sub><br>
         <sub>GirlScript Summer of Code</sub></summary>
         <br>
         <table>
@@ -158,7 +101,7 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
     </td>
     <td>
       <details>
-        <summary><b>Contributor @ FOSSASIA</b> &nbsp;·&nbsp; <sub>8 merged PRs ▾</sub><br>
+        <summary><b>Contributor @ FOSSASIA</b>  ·  <sub>9 merged PRs ▾</sub><br>
         <sub>Free and Open Source Software for Asia</sub></summary>
         <br>
         <table>
@@ -166,6 +109,11 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
             <th align="left">Pull Request</th>
             <th align="left">Repository</th>
             <th align="left">Merged</th>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/fossasia/eventyay/pull/8163"><b>#8163</b> — feat(cfp): add public visibility for speaker photo details</a></td>
+            <td><code>fossasia/eventyay</code></td>
+            <td><sub>2026-12-15</sub></td>
           </tr>
           <tr>
             <td><a href="https://github.com/fossasia/eventyay/pull/8063"><b>#8063</b> — fix(orga): render Rooms, Tracks, and Session Types table headings as plain bold text</a></td>
@@ -224,22 +172,8 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
 
 <br>
 
-### 🎯 Hackathons
+### te this co🎯 Hackathons
 
 <table width="100%" style="border: none; border-collapse: collapse;">
   <tr>
     <td width="75%" valign="top">
-
-🏆 **Winner — Swim with TinyFish Hackathon** &nbsp;·&nbsp; <sub>Organized by Ignite Rooms</sub><br><br>
-**[Turing-Agent](https://github.com/Turing-agent/Turing-agent)** &nbsp;·&nbsp; <samp>python, fastapi, groq, tinyfish, n8n</samp><br>
-We built a multi-platform AI-powered QA solution (scoped around Jira for the hackathon) that uses TinyFish to extract and validate user complaints, identify affected code, suggest fixes, and check for related existing issues. It bridges Jira-like dashboards with GitHub, allowing maintainers to discuss and refine solutions before automatically converting approved complaints into structured, implementation-ready GitHub issues.
-
-
-</td>
-    <td width="25%" align="center" valign="middle">
-      <a href="https://github.com/Turing-agent/Turing-agent">
-        <img src="./assets/tinyfish_ai_logo.jpg" width="95" height="95" alt="Swim with TinyFish Hackathon" style="border-radius: 12px;" />
-      </a>
-    </td>
-  </tr>
-</table>
