@@ -158,7 +158,7 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
     </td>
     <td>
       <details>
-        <summary><b>Contributor @ FOSSASIA</b> &nbsp;·&nbsp; <sub>9 merged PRs ▾</sub><br>
+        <summary><b>Contributor @ FOSSASIA</b> &nbsp;·&nbsp; <sub>10 merged PRs ▾</sub><br>
         <sub>Free and Open Source Software for Asia</sub></summary>
         <br>
         <table>
@@ -166,6 +166,11 @@ Self-trained deepfake video detection system built using a Vision Transformer<br
             <th align="left">Pull Request</th>
             <th align="left">Repository</th>
             <th align="left">Merged</th>
+          </tr>
+          <tr>
+            <td><a href="https://github.com/fossasia/eventyay/pull/8702"><b>#8702</b> — fix(video): highlight unread direct messages</a></td>
+            <td><code>fossasia/eventyay</code></td>
+            <td><sub>2026-12-24</sub></td>
           </tr>
           <tr>
             <td><a href="https://github.com/fossasia/eventyay/pull/8163"><b>#8163</b> — feat(cfp): add public visibility for speaker photo details</a></td>
